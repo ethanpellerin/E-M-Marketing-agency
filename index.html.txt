@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E&M Marketing - Offre</title>
+<style>
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0a1a2f;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .offer-section {
+    background-color: #1c1c1c;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  }
+  .offer-section h1 {
+    color: #d4af37; /* doré */
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  .offer-section p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  .cta-button {
+    background-color: #d4af37;
+    color: #0a1a2f;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .cta-button:hover {
+    background-color: #b9982d;
+  }
+</style>
+</head>
+<body>
+  <div class="offer-section">
+    <h1>E&M Marketing</h1>
+    <p>Profitez de <strong>14 jours d'essai gratuit</strong> : vous ne payez que vos publicités, jamais nos honoraires. Chaque mois, nous vous fournissons des <strong>rapports détaillés</strong> pour suivre vos performances et votre retour sur investissement.</p>
+    <a href="#" class="cta-button">Commencer l'essai gratuit</a>
+  </div>
+</body>
+</html>
